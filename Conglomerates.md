@@ -82,9 +82,10 @@ generation.
 
 Milestone thresholds are scaled ×1.5 (rounded up) and evaluated on your **combined team
 total** rather than your own stats alone -- e.g. Terraformer's threshold rises from 35 to 53
-TR, combining both teammates' ratings. Claiming a milestone still costs the claimer 1
-Coordination as usual, but its 8 VP is **team-only** -- it's added to your Team Score, not to
-either teammate's own personal score.
+TR, combining both teammates' ratings. This applies to every milestone in the game, including
+expansion ones (Venus, Turmoil, Moon, Ares, Underworld). Claiming a milestone still costs the
+claimer 1 Coordination as usual, but its 8 VP is **team-only** -- it's added to your Team
+Score, not to either teammate's own personal score.
 
 Two exceptions:
 
