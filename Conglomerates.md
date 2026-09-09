@@ -73,9 +73,10 @@ titanium, plants, energy, or heat). Send the M€ and the resource to your teamm
 </tr>
 </table>
 
-**Escalating cost**: every time either teammate uses a given Team Action, its Coordination
-cost goes up by 1 *for both of you*, for the rest of that generation. The cost resets back to
-its base value (2 / 1 / 1) at the start of the next generation.
+**Escalating cost**: every time you use a given Team Action, its Coordination cost goes up by
+1 *for you* (not your teammate), for the rest of that generation. Each of you tracks your own
+cost separately. The cost resets back to its base value (2 / 1 / 1) at the start of the next
+generation.
 
 ## Milestones
 
