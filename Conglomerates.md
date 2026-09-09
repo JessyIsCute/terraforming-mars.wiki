@@ -83,7 +83,8 @@ generation.
 Milestone thresholds are scaled ×1.5 (rounded up) and evaluated on your **combined team
 total** rather than your own stats alone -- e.g. Terraformer's threshold rises from 35 to 53
 TR, combining both teammates' ratings. Claiming a milestone still costs the claimer 1
-Coordination as usual, but its 8 VP now goes to the whole **team**, not just the claimer.
+Coordination as usual, but its 8 VP is **team-only** -- it's added to your Team Score, not to
+either teammate's own personal score.
 
 Two exceptions:
 
@@ -99,8 +100,9 @@ Two exceptions:
 Funding cost is raised from 8 / 14 / 20 M€ to **12 / 18 / 24 M€**. Awards are still ranked
 live throughout the game, but ranking now compares each **team's** combined score, not
 individual players. Funding an award still costs the funder 1 Coordination immediately; the
-8 end-game VP goes win-take-all to the team with the best combined score (a tie means both
-teams get it).
+8 end-game VP is **team-only** (like milestones above) -- win-take-all to the team with the
+best combined score (a tie means both teams get it), added to the Team Score, never to
+either individual player's own score.
 
 ## Team Score
 
