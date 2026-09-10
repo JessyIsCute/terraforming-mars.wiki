@@ -15,20 +15,23 @@
 </td></tr>
 </table>
 
-MutationMarkets replaces the normal card draft with a shared, visible market: project cards
-sit in a row, and players bid M€ to win them. Overlapping the market is a second row of
-Mutation and Infection tiles -- win a project card while a tile still covers its slot, and
-the card comes to you permanently modified. A Mutation is a reward (usually gated behind a
-small requirement); an Infection is a penalty anyone can pick up.
+MutationMarkets adds a shared, visible market alongside the normal game -- it doesn't touch
+the research/draft phase at all. Project cards sit in a row, and on your turn, bidding on one
+is simply one more option next to playing a card or using a standard project. Overlapping the
+market is a second row of Mutation and Infection tiles -- win a project card while a tile
+still covers its slot, and the card comes to you permanently modified. A Mutation is a reward
+(usually gated behind a small requirement); an Infection is a penalty anyone can pick up.
 
 ## The Market
 
 Six project-card slots sit in a row. The two end slots (leftmost and rightmost) are preview
-slots -- visible, but not yet up for bidding. The four middle slots are active: players take
-turns placing open M€ bids on them, with a fixed minimum bid per position (4 M€ / 3 M€ / 2 M€
-/ 1 M€, cheapest at the newly-revealed end). Bid money is held immediately; if you're
-outbid, you get it back in full. An auction settles automatically once a full round passes
-with no new bid -- the high bidder wins the card into their hand.
+slots -- visible, but not yet up for bidding. The four middle slots are active: on any turn
+where it's available to you, bidding on one of them is an action you can take, right
+alongside playing a card, using a standard project, or passing -- not a separate phase.
+There's a fixed minimum bid per position (4 M€ / 3 M€ / 2 M€ / 1 M€, cheapest at the
+newly-revealed end). Bid money is held immediately; if you're outbid, you get it back in
+full. An auction settles automatically once a full round passes with no new bid -- the high
+bidder wins the card into their hand.
 
 Layered over the project slots are Mutation/Infection tiles, each spanning one or two card
 slots (they rearrange and swap rows each generation, so which project card a given tile
