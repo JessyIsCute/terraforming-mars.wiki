@@ -12,6 +12,7 @@
 </ul>
 </td></tr>
 </table>
+(Includes silly cards)
 
 Sillyfication is a large, general-purpose card pool -- deliberately silly names, but every
 card reads with the same terse, official-style wording as a real Terraforming Mars card. It
