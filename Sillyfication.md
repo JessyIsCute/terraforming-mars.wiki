@@ -19,10 +19,7 @@ card reads with the same terse, official-style wording as a real Terraforming Ma
 isn't built around one central new mechanic; instead it's a broad mix of automated, active,
 and event cards spanning every tag, plus a handful of genuinely new tricks (real card
 duplication, tag-substitution corporations, mid-generation research phases) sprinkled in
-among more ordinary resource-and-production cards. A related fan module that used to be
-folded into this one, "Teco," has since been fully merged in -- its cards (numbered `T##`)
-are just part of the Sillyfication pool now. A separate expansion, **BetterMars**, was later
-split *out* of Sillyfication and is documented on its own page.
+among more ordinary resource-and-production cards.
 
 ## New corporations
 
