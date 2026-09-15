@@ -52,7 +52,7 @@ tiles above still works without Ares -- only their printed adjacency payout is a
 <tr><td>Dogs in Space</td><td>Holds Animal (1 VP/2). Gains 1 whenever you play a Space-tagged card.</td></tr>
 <tr><td>Martian Rangers</td><td>Your Animal resources can't be removed by opponents; adds 2 animals to an eligible card of yours.</td></tr>
 <tr><td>Opening of Natural Reserves</td><td>Event. VP = 1 per 4 animals across your other Animal cards.</td></tr>
-<tr><td>Clonation</td><td>Needs Scientists ruling. Adds 1 animal to every card you own that already has one.</td></tr>
+<tr><td>Clonation</td><td>Needs Turmoil, Scientists ruling. Adds 1 animal to every card you own that already has one.</td></tr>
 <tr><td>Prehistoric Beasts</td><td>Needs 5 Science tags. +2 M€ production; action: 2 plants → 1 animal; VP per animal.</td></tr>
 <tr><td>Stem Cell Research Center</td><td>+1 M€ production; gains a microbe (on any card) whenever anyone places a city.</td></tr>
 <tr><td>Bioreactors</td><td>Needs 2 Science tags. Doubles every microbe you add to any card.</td></tr>
@@ -64,7 +64,7 @@ tiles above still works without Ares -- only their printed adjacency payout is a
 <tr><td>Ecoplants</td><td>Needs plant production. Your greeneries cost 1 fewer plant; anything placing a greenery costs 2 M€ less.</td></tr>
 <tr><td>Greenhouse Lights</td><td>Needs Empower ruling. Action: -1 energy production for +1 plant production.</td></tr>
 <tr><td>Rooftop Gardens of Noctis</td><td>+1 plant production; VP per city you own on Mars specifically.</td></tr>
-<tr><td>Temple of Gaia at Elysium</td><td>Needs Greens ruling. +1 plant production per greenery you own; VP per 3 greeneries.</td></tr>
+<tr><td>Temple of Gaia at Elysium</td><td>Needs Turmoil, Greens ruling. +1 plant production per greenery you own; VP per 3 greeneries.</td></tr>
 </table>
 
 ## Science, tags, and card draw
@@ -93,7 +93,7 @@ tiles above still works without Ares -- only their printed adjacency payout is a
 <tr><td>Great Martian Archives</td><td>Transhumanists. Counts as having every tag once.</td></tr>
 <tr><td>Electoral Campaign</td><td>Centrists. Everyone gains 1 TR; you gain 7 M€.</td></tr>
 <tr><td>Tax the Rich</td><td>Populists (VP -2). Pushed into an opponent's played-card pile -- they carry the VP penalty, not you.</td></tr>
-<tr><td>Tharsis Colossus</td><td>Mars First. VP = 1 per 3 Building tags.</td></tr>
+<tr><td>Tharsis Colossus</td><td>Needs Turmoil, Mars First ruling. VP = 1 per 3 Building tags.</td></tr>
 <tr><td>Utopia Planitia Spaceport</td><td>Unity (VP 2). Parks a Space+Event card you play, then can replay it 8 M€ cheaper and convert its VP to TR.</td></tr>
 </table>
 
@@ -138,16 +138,10 @@ can only be placed over your own existing greenery, and afterward counts as a ci
 <tr><th>Requires</th><th>Cards</th></tr>
 <tr><td>Venus</td><td>Cloud City RA, Tropospheric City</td></tr>
 <tr><td>The Moon</td><td>Moon Mineral Metropolis</td></tr>
+<tr><td>Turmoil</td><td>Clonation</td></tr>
 <tr><td>Turmoil + More Parties</td><td>Mobile Biological Dome, Greenhouse Lights, Corrupted Delegate, Terraforming Bureau Restructuring, Great Martian Archives, Electoral Campaign, Tax the Rich</td></tr>
-<tr><td>Turmoil + Pathfinders</td><td>Utopia Planitia Spaceport</td></tr>
-<tr><td>Pathfinders</td><td>Harbor Borealis, Rooftop Gardens of Noctis, Great Lighthouse of Alba Patera, Great Face of Cydonia, Statue of Von Braun on Olympus Mons, Tharsis Colossus, Temple of Gaia at Elysium, Tharsis Pumping Hub, Observatory on Olympus Mons</td></tr>
+<tr><td>Turmoil + Pathfinders</td><td>Utopia Planitia Spaceport, Tharsis Colossus, Temple of Gaia at Elysium</td></tr>
+<tr><td>Pathfinders</td><td>Harbor Borealis, Rooftop Gardens of Noctis, Great Lighthouse of Alba Patera, Great Face of Cydonia, Statue of Von Braun on Olympus Mons, Tharsis Pumping Hub, Observatory on Olympus Mons</td></tr>
 </table>
 
-The remaining ~47 cards need nothing beyond Rob Antilles itself.
-
-**One caveat worth knowing:** Tharsis Colossus and Temple of Gaia at Elysium are listed above
-under Pathfinders, and Clonation isn't gated by any expansion at all -- but all three check a
-*base-game* Turmoil party ruling (Mars First, Greens, and Scientists respectively) as part of
-their play requirement, and checking that without Turmoil enabled throws rather than quietly
-failing. In practice, treat all three as also needing Turmoil, even though the setup screen
-won't warn you.
+The remaining ~46 cards need nothing beyond Rob Antilles itself.

@@ -43,7 +43,7 @@ project card.
 <tr><td><b>Terraforming Office</b> (Active, 5 M€; needs Bureaucrats ruling)</td><td>Action: once per generation, take an extra action.</td></tr>
 <tr><td><b>Flying Garden</b> (Automated, 20 M€, Building, VP 2; needs Spome ruling)</td><td>Places a greenery that doesn't raise oxygen; -1 energy, +1 plant production.</td></tr>
 <tr><td><b>Free City</b> (Automated, 8 M€, City+Building, VP 2; needs Populists ruling)</td><td>Places an unowned city tile.</td></tr>
-<tr><td><b>Great Leap Forward</b> (Automated, 24 M€; requires being Chairman)</td><td>Raises temperature and oxygen 1 step each, places an ocean tile. Needs Turmoil in play to even check its requirement -- see the compatibility note below.</td></tr>
+<tr><td><b>Great Leap Forward</b> (Automated, 24 M€; needs Turmoil, requires being Chairman)</td><td>Raises temperature and oxygen 1 step each, places an ocean tile.</td></tr>
 <tr><td><b>Martian Stock Exchange</b> (Active, 26 M€, Mars+Building, VP 2; needs Pathfinders)</td><td>+3 M€ production; whenever anyone plays an Event, you may shift any colony's trade track 1 step.</td></tr>
 </table>
 
@@ -134,14 +134,9 @@ it, you gain 2 M€. On play it also gives -1 energy / +3 M€ production.
 <tr><th>Requires</th><th>Cards</th></tr>
 <tr><td>Venus</td><td>Three Planets System</td></tr>
 <tr><td>Colonies</td><td>New Frontier, Colony Scrapping, Space Pirates, Galaxy Express</td></tr>
-<tr><td>Turmoil</td><td>Backstabbing</td></tr>
+<tr><td>Turmoil</td><td>Backstabbing, Great Leap Forward</td></tr>
 <tr><td>Turmoil + More Parties</td><td>Flying Garden, Terraforming Office, Free City (each needs a party only More Parties adds)</td></tr>
 <tr><td>Pathfinders</td><td>Hidden City, Solar Senate, Martian Stock Exchange, Blue Mars</td></tr>
 </table>
 
-The remaining ~62 cards need nothing beyond Ides of Mars itself.
-
-**One caveat worth knowing:** *Great Leap Forward* isn't gated by the compatibility system
-the way Backstabbing is, but its "must be Chairman" requirement only works if Turmoil is
-actually enabled -- checking it in a Turmoil-less game throws rather than quietly failing.
-In practice, treat it as a Turmoil card even though the setup screen won't warn you.
+The remaining ~61 cards need nothing beyond Ides of Mars itself.
